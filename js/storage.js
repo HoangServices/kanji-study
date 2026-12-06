@@ -25,7 +25,8 @@ export function parseBackup(raw) {
         !isoTime(lastAnsweredAt) || correct+wrong === 0) invalid();
     if (wrong === 0) {
       if (lastWrongAt !== null || correctStreak !== correct) invalid();
-    } else if (!isoTime(lastWrongAt) || Date.parse(lastWrongAt) > Date.parse(lastAnsweredAt) ||
+    // 手動の時計調整で、以前の誤答時刻が最新の正答時刻より後になる場合がある。
+    } else if (!isoTime(lastWrongAt) ||
         (correctStreak === 0 && Date.parse(lastWrongAt) !== Date.parse(lastAnsweredAt))) invalid();
     answers += correct + wrong;
     clean.words[id] = {correct,wrong,correctStreak,lastAnsweredAt,lastWrongAt};
@@ -53,6 +54,8 @@ function write(action) {
 export function saveAnswer(id, correct) {
   return write(() => {
     const latest = readHistory();
+    const total = Object.values(latest.days).reduce((sum,n) => sum+n,0);
+    if (total === Number.MAX_SAFE_INTEGER) throw new Error('記録できる回答数の上限に達しました。');
     recordAnswer(latest,id,correct);
     localStorage.setItem(key,JSON.stringify(latest));
     return latest;

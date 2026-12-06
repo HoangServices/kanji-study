@@ -1,5 +1,5 @@
 // 教材・画面を更新するときは版番号を上げる。各版が独立した一式を持つ。
-const version = '0.4.0';
+const version = '0.4.1';
 const scope = self.registration.scope;
 const prefix = 'kanji-study:' + encodeURIComponent(scope) + ':';
 const cacheName = prefix + version;

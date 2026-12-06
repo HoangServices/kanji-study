@@ -12,6 +12,8 @@ node tools/serve.mjs
 
 標準のURLは http://127.0.0.1:4173/ です。使用中なら `node tools/serve.mjs 4174` のように別のポートを指定できます。終了はPowerShellでCtrl+Cを押します。サーバー経由で開くことで、ブラウザが教材JSONとJavaScriptモジュールを読み込めます。
 
+このプロジェクトのPCプレビューでは [ポート4174のホーム](http://127.0.0.1:4174/) を使用しています。再起動するときは同じ開発フォルダで `node tools/serve.mjs 4174` を実行すると、同じブラウザから以前の学習記録を開けます。
+
 ## 教材とプログラム
 
 - `data/words/hr.json` に読み、誤答3つ、日越の意味・例文があります。校正するときは単語のIDを維持します。
@@ -21,6 +23,7 @@ node tools/serve.mjs
 - `js/study-views.js` が単語帳・苦手復習・学習記録・設定を表示します。
 - `index.html`、`js/views.js`、`css/style.css` が画面の構造、各画面の表示、見た目を担当します。
 - `docs/` に要件、基本設計、テスト計画があります。
+- PCで実施した試験と実機での確認項目は [開発工程・テスト計画書のPhase 5実施結果](docs/DEVELOPMENT_PLAN.md#phase-5実施結果) に記録しています。
 
 ## 学習記録を試す
 
