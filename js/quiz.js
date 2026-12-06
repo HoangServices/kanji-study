@@ -8,8 +8,9 @@ function shuffled(items) {
   return copy;
 }
 
-export function startQuiz(words, count) {
-  const questions = shuffled(words).slice(0, count).map(word => ({
+export function startQuiz(words, count, ranked = false) {
+  const candidates = ranked ? words : shuffled(words);
+  const questions = candidates.slice(0, count).map(word => ({
     word, choices: shuffled([word.reading, ...word.distractors]), answer: null
   }));
   return {questions, index: 0, correct: 0};

@@ -1,27 +1,27 @@
 // 教材やコース名はすべてテキストノードにして画面へ渡す。
-function el(tag, cls, ...children) {
+export function el(tag, cls, ...children) {
   const node = document.createElement(tag);
   node.className = cls;
   node.append(...children);
   return node;
 }
-function vi(text) {
+export function vi(text) {
   const node = el('small','vi',text);
   node.lang = 'vi';
   return node;
 }
-function button(label, action, kind = 'primary') {
+export function button(label, action, kind = 'primary') {
   const node = el('button', kind, label);
   node.onclick = action;
   return node;
 }
-function title(ja, translation) {
+export function title(ja, translation) {
   return el('div','heading',el('h1','',ja),vi(translation));
 }
-function actionRow(name, translation, action) {
+export function actionRow(name, translation, action) {
   return button(el('span','row-inner',el('span','',name,vi(translation)),el('span','arrow','→')), action,'row');
 }
-export function home(course, words, start, courses) {
+export function home(course, words, start, courses, go) {
   const sample = words.find(w => w.word === '進捗') ?? words[0];
   const card = el('aside','sample',el('div','paper',el('span','category',sample.category),
     el('strong','sample-word',sample.word),el('span','reading',sample.reading),vi(sample.meaningVi)));
@@ -30,7 +30,12 @@ export function home(course, words, start, courses) {
     el('p','intro','職場で使う言葉の読み方を、四択で練習しましょう。'),
     button('今日の学習を始める　→',start)),card),
     el('section','home-courses',el('div','section-title',el('h2','','学習コース'),button('コース一覧　→',courses,'link')),
-    actionRow(course.nameJa+'　·　'+words.length+'語',course.nameVi,start)));
+    actionRow(course.nameJa+'　·　'+words.length+'語',course.nameVi,start)),
+    el('section','home-courses',el('h2','','学習メニュー'),
+      el('div','menu-grid',actionRow('単語帳','Sổ từ vựng',()=>go('words')),
+        actionRow('苦手単語の復習','Ôn từ hay sai',()=>go('review')),
+        actionRow('学習記録','Thống kê học tập',()=>go('stats')),
+        actionRow('設定','Cài đặt',()=>go('settings')))));
 }
 export function courseList(courses, select) {
   const section = el('section','panel',title('コース選択','Chọn khóa học'));
