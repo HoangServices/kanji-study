@@ -21,7 +21,7 @@ export function title(ja, translation) {
 export function actionRow(name, translation, action) {
   return button(el('span','row-inner',el('span','',name,vi(translation)),el('span','arrow','→')), action,'row');
 }
-export function home(course, words, start, courses, go) {
+export function home(course, words, start, courses, go, catalog, selectCourse) {
   const sample = words.find(w => w.word === '進捗') ?? words[0];
   const card = el('aside','sample',el('div','paper',el('span','category',sample.category),
     el('strong','sample-word',sample.word),el('span','reading',sample.reading),vi(sample.meaningVi)));
@@ -30,7 +30,8 @@ export function home(course, words, start, courses, go) {
     el('p','intro','職場で使う言葉の読み方を、四択で練習しましょう。'),
     button('今日の学習を始める　→',start)),card),
     el('section','home-courses',el('div','section-title',el('h2','','学習コース'),button('コース一覧　→',courses,'link')),
-    actionRow(course.nameJa+'　·　'+words.length+'語',course.nameVi,start)),
+    ...catalog.courses.filter(c => catalog.lessons.has(c.id)).map(c =>
+      actionRow(c.nameJa+'　·　'+catalog.lessons.get(c.id).length+'語',c.nameVi,()=>selectCourse(c.id)))),
     el('section','home-courses',el('h2','','学習メニュー'),
       el('div','menu-grid',actionRow('単語帳','Sổ từ vựng',()=>go('words')),
         actionRow('苦手単語の復習','Ôn từ hay sai',()=>go('review')),

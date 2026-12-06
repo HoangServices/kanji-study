@@ -1,5 +1,5 @@
 // 教材・画面を更新するときは版番号を上げる。各版が独立した一式を持つ。
-const version = '0.4.1';
+const version = '0.5.0';
 const scope = self.registration.scope;
 const prefix = 'kanji-study:' + encodeURIComponent(scope) + ':';
 const cacheName = prefix + version;
@@ -7,6 +7,7 @@ const files = [
   'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/app.js', 'js/catalog.js', 'js/quiz.js', 'js/views.js', 'js/study-views.js',
   'js/progress.js', 'js/storage.js', 'js/pwa.js', 'data/courses.json', 'data/words/hr.json',
+  'data/words/automotive.json', 'data/words/business.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
 ];
 const urls = new Set(files.map(file => new URL(file,scope).href));

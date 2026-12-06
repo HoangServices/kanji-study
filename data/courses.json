@@ -22,13 +22,15 @@
     "id": "automotive",
     "nameJa": "自動車整備",
     "nameVi": "Bảo dưỡng ô tô",
-    "status": "planned"
+    "status": "available",
+    "wordsFile": "data/words/automotive.json"
   },
   {
     "id": "business",
     "nameJa": "ビジネス共通",
     "nameVi": "Tiếng Nhật kinh doanh",
-    "status": "planned"
+    "status": "available",
+    "wordsFile": "data/words/business.json"
   },
   {
     "id": "life",

@@ -2,14 +2,26 @@ import {el, vi, title, button, actionRow} from './views.js';
 import {status, totals, streak, dayKey} from './progress.js';
 import {parseBackup, rawHistory, readHistory, replaceHistory} from './storage.js';
 
-export function vocabulary(words, history) {
+function courseSelect(courses, value, all = false) {
+  const select = el('select','');
+  if (all) select.add(new Option('すべてのコース',''));
+  for (const course of courses) select.add(new Option(course.nameJa,course.id));
+  select.value = value;
+  return select;
+}
+
+export function vocabulary(words, history, courses) {
   const search = el('input','');
   search.type = 'search';
   search.placeholder = '単語・読み・ベトナム語訳';
   const category = el('select','');
-  for (const name of ['', ...new Set(words.map(w => w.category))]) {
-    category.add(new Option(name || 'すべて', name));
+  const course = courseSelect(courses,'',true);
+  function categories() {
+    category.replaceChildren(new Option('すべて',''));
+    const scoped = words.filter(w => !course.value || w.courseId === course.value);
+    for (const name of new Set(scoped.map(w => w.category))) category.add(new Option(name,name));
   }
+  categories();
   const count = el('p','category');
   count.setAttribute('aria-live','polite');
   const list = el('div','word-list');
@@ -17,26 +29,45 @@ export function vocabulary(words, history) {
   function filter() {
     list.replaceChildren();
     const query = normalize(search.value);
-    const matches = words.filter(w => (!category.value || w.category === category.value) &&
+    const matches = words.filter(w => (!course.value || w.courseId === course.value) &&
+      (!category.value || w.category === category.value) &&
       [w.word,w.reading,w.meaningVi].some(value => normalize(value).includes(query)));
     count.textContent = matches.length+'語';
-    for (const w of matches) {
-      list.append(el('details','word-card',el('summary','',el('strong','',w.word),
-        el('span','',w.reading),el('small','category',status(history.words[w.id]))),
-        el('p','category',w.category),el('p','',w.meaningJa,vi(w.meaningVi)),
-        el('p','',w.exampleJa,vi(w.exampleVi))));
+    let shown = 0;
+    // 検索は全件を対象にし、スマートフォンに描画する件数だけを区切る。
+    function appendPage() {
+      const batch = matches.slice(shown,shown+50);
+      for (const w of batch) {
+        list.append(el('details','word-card',el('summary','',el('strong','',w.word),
+          el('span','',w.reading),el('small','category',status(history.words[w.id]))),
+          el('p','category',w.category),el('p','',w.meaningJa,vi(w.meaningVi)),
+          el('p','',w.exampleJa,vi(w.exampleVi))));
+      }
+      shown += batch.length;
+      if (shown < matches.length) {
+        const more = button('続きを表示（残り'+(matches.length-shown)+'語）',()=>{
+          more.remove();
+          appendPage();
+        },'row');
+        list.append(more);
+      }
     }
+    appendPage();
     if (!matches.length) list.append(el('p','','該当する単語がありません。'),
-      button('条件を解除',()=>{ search.value = ''; category.value = ''; filter(); search.focus(); }));
+      button('条件を解除',()=>{ search.value = ''; course.value = ''; categories(); filter(); search.focus(); }));
   }
   search.oninput = category.onchange = filter;
+  course.onchange = () => { categories(); filter(); };
   filter();
   return el('section','panel',title('単語帳','Sổ từ vựng'),
-    el('div','filters',el('label','','検索',search),el('label','','カテゴリー',category)),count,list);
+    el('div','filters',el('label','','検索',search),el('label','','コース',course),el('label','','カテゴリー',category)),count,list);
 }
 
-export function review(course, candidates, start, normal) {
+export function review(course, candidates, start, normal, courses, selectCourse) {
+  const select = courseSelect(courses,course.id);
+  select.onchange = () => selectCourse(select.value);
   const page = el('section','panel',title('苦手単語の復習','Ôn từ hay sai'),
+    el('div','filters',el('label','','復習するコース',select)),
     el('p','category',course.nameJa+' ／ '+candidates.length+'語'));
   if (!candidates.length) {
     page.append(el('p','','現在、復習対象の単語はありません。'),actionRow('通常の学習へ','Luyện tập',normal));
@@ -122,5 +153,5 @@ export function settings() {
     el('p','','iPhone：Safariの共有メニューで「ホーム画面に追加」を選びます。「ウェブアプリとして開く」が表示されたらオンにして「追加」を押します。'),
     el('p','','Android：Chromeのメニュー（︙）で「ホーム画面に追加」から「インストール」を選びます。'),
     el('p','','初回は通信できる状態でアイコンから起動し、画面下に「オフライン利用可」と表示されてから通信を切ってください。'),
-    el('p','category','バージョン 0.4.1'));
+    el('p','category','バージョン 0.5.0'));
 }

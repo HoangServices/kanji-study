@@ -22,15 +22,23 @@ function render() {
   const page = location.hash.slice(1) || 'home';
   const course = catalog.courses.find(c => c.id === courseId);
   const words = catalog.lessons.get(courseId);
+  const available = catalog.courses.filter(c => catalog.lessons.has(c.id));
+  function selectCourse(id) {
+    courseId = id;
+    go('setup');
+  }
   let view;
   if (['words','review','stats'].includes(page)) {
     try {
       const history = readHistory();
-      if (page === 'words') view = study.vocabulary([...catalog.lessons.values()].flat(),history);
+      if (page === 'words') view = study.vocabulary([...catalog.lessons.values()].flat(),history,available);
       if (page === 'stats') view = study.statistics(catalog,history);
       if (page === 'review') {
         const candidates = weakWords(words,history);
-        view = study.review(course,candidates,n=>begin(candidates,n,true),()=>go('setup'));
+        view = study.review(course,candidates,n=>begin(candidates,n,true),()=>go('setup'),available,id=>{
+          courseId = id;
+          render();
+        });
       }
     } catch (error) {
       view = views.el('section','panel',views.title('履歴を読み取れません','Không thể đọc lịch sử'),
@@ -39,7 +47,7 @@ function render() {
   } else if (page === 'settings') {
     view = study.settings();
   } else if (page === 'courses') {
-    view = views.courseList(catalog.courses, id => { courseId = id; go('setup'); });
+    view = views.courseList(catalog.courses, selectCourse);
   } else if (page === 'setup') {
     view = views.setup(course, words.length, n => begin(words,n));
   } else if (page === 'quiz' && session && !session.done) {
@@ -72,7 +80,7 @@ function render() {
     const missed = missedWords(session);
     view = views.result(session, missed, () => begin(missed,missed.length), () => go('setup'));
   } else if (page === 'home') {
-    view = views.home(course,words,()=>go('setup'),()=>go('courses'),go);
+    view = views.home(course,words,()=>go('setup'),()=>go('courses'),go,catalog,selectCourse);
   } else {
     location.replace('#home');
     return;
