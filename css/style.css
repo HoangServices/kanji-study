@@ -4,6 +4,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
+#offline-status { max-width: 960px; margin: 0 auto; padding: 0 20px max(20px,env(safe-area-inset-bottom)); color: #526575; text-align: center; font-size: .88rem; }
 header { background: #fff; border-bottom: 1px solid #dae0e4; }
 .bar, main { width: min(100% - 40px, 960px); margin-inline: auto; }
 .bar, nav, .brand, .meta, .row-inner, .section-title, .planned { display: flex; align-items: center; }

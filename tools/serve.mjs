@@ -3,11 +3,12 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
-const types = {html:'text/html', css:'text/css', js:'text/javascript', json:'application/json'};
+const types = {html:'text/html', css:'text/css', js:'text/javascript', json:'application/json',
+  webmanifest:'application/manifest+json', png:'image/png'};
 const server = createServer(async (request, response) => {
   const path = new URL(request.url, 'http://localhost').pathname;
   const file = path === '/' ? 'index.html' : path.slice(1);
-  const publicFile = /^(index\.html|css\/[\w-]+\.css|js\/[\w-]+\.js|data\/(words\/)?[\w-]+\.json)$/;
+  const publicFile = /^(index\.html|sw\.js|manifest\.webmanifest|icons\/[\w-]+\.png|css\/[\w-]+\.css|js\/[\w-]+\.js|data\/(words\/)?[\w-]+\.json)$/;
   if (!publicFile.test(file)) {
     response.writeHead(404).end();
     return;
