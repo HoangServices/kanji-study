@@ -1,0 +1,482 @@
+[
+  {
+    "id": "hr-0001",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "随時",
+    "reading": "ずいじ",
+    "distractors": [
+      "すいじ",
+      "ずいし",
+      "ついじ"
+    ],
+    "meaningJa": "必要に応じて、その時々に行うこと。",
+    "meaningVi": "Bất cứ khi nào cần.",
+    "exampleJa": "応募書類は随時受け付けています。",
+    "exampleVi": "Chúng tôi tiếp nhận hồ sơ ứng tuyển bất cứ lúc nào."
+  },
+  {
+    "id": "hr-0002",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "過不足",
+    "reading": "かふそく",
+    "distractors": [
+      "かぶそく",
+      "かふぞく",
+      "かふそっく"
+    ],
+    "meaningJa": "多すぎることと、足りないこと。",
+    "meaningVi": "Sự thừa hoặc thiếu.",
+    "exampleJa": "配布資料の部数に過不足がないか確認します。",
+    "exampleVi": "Tôi kiểm tra xem số bản tài liệu phát ra có thừa hoặc thiếu không."
+  },
+  {
+    "id": "hr-0003",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "遵守",
+    "reading": "じゅんしゅ",
+    "distractors": [
+      "じゅんす",
+      "じゅうしゅ",
+      "そんしゅ"
+    ],
+    "meaningJa": "規則や決まりを守ること。",
+    "meaningVi": "Tuân thủ quy định.",
+    "exampleJa": "社内の規則を遵守してください。",
+    "exampleVi": "Vui lòng tuân thủ nội quy công ty."
+  },
+  {
+    "id": "hr-0004",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "所轄",
+    "reading": "しょかつ",
+    "distractors": [
+      "しょがつ",
+      "しょかち",
+      "しょうかつ"
+    ],
+    "meaningJa": "ある地域や業務を担当し、管理すること。",
+    "meaningVi": "Việc phụ trách và quản lý một địa bàn hoặc lĩnh vực.",
+    "exampleJa": "所轄の事務所に問い合わせました。",
+    "exampleVi": "Tôi đã liên hệ với văn phòng phụ trách khu vực."
+  },
+  {
+    "id": "hr-0005",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "先方",
+    "reading": "せんぽう",
+    "distractors": [
+      "せんぼう",
+      "ぜんぽう",
+      "せいぽう"
+    ],
+    "meaningJa": "やり取りをしている相手や相手の組織。",
+    "meaningVi": "Phía đối tác, bên kia.",
+    "exampleJa": "先方の都合を確認します。",
+    "exampleVi": "Tôi sẽ hỏi xem phía đối tác có thuận tiện không."
+  },
+  {
+    "id": "hr-0006",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "各位",
+    "reading": "かくい",
+    "distractors": [
+      "かくえ",
+      "かっくい",
+      "かごい"
+    ],
+    "meaningJa": "複数の相手を敬って呼ぶ言い方。",
+    "meaningVi": "Cách gọi kính trọng dành cho nhiều người nhận.",
+    "exampleJa": "案内メールの宛名を「社員各位」としました。",
+    "exampleVi": "Tôi mở đầu thư thông báo bằng cụm “Kính gửi toàn thể nhân viên”."
+  },
+  {
+    "id": "hr-0007",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "御中",
+    "reading": "おんちゅう",
+    "distractors": [
+      "ごちゅう",
+      "おんじゅう",
+      "おうちゅう"
+    ],
+    "meaningJa": "組織や部署に送るとき、宛名に添える敬称。",
+    "meaningVi": "Kính gửi, dùng sau tên tổ chức hoặc phòng ban nhận thư.",
+    "exampleJa": "封筒に「人事部御中」と書きました。",
+    "exampleVi": "Tôi ghi “Kính gửi Phòng Nhân sự” trên phong bì."
+  },
+  {
+    "id": "hr-0008",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "宛名",
+    "reading": "あてな",
+    "distractors": [
+      "あでな",
+      "あてめい",
+      "あとな"
+    ],
+    "meaningJa": "手紙や荷物の受取人の名前や組織名。",
+    "meaningVi": "Tên người hoặc tổ chức nhận thư, bưu phẩm.",
+    "exampleJa": "送る前に宛名を確認してください。",
+    "exampleVi": "Vui lòng kiểm tra tên người nhận trước khi gửi."
+  },
+  {
+    "id": "hr-0009",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "別添",
+    "reading": "べってん",
+    "distractors": [
+      "べつでん",
+      "べっでん",
+      "べってい"
+    ],
+    "meaningJa": "本文とは別に資料を添えること。また、その資料。",
+    "meaningVi": "Việc đính kèm tài liệu riêng hoặc chính tài liệu đó.",
+    "exampleJa": "日程は別添の資料をご覧ください。",
+    "exampleVi": "Vui lòng xem lịch trình trong tài liệu đính kèm."
+  },
+  {
+    "id": "hr-0010",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "照会",
+    "reading": "しょうかい",
+    "distractors": [
+      "しょうがい",
+      "しゅうかい",
+      "しょうけい"
+    ],
+    "meaningJa": "情報を確かめるために問い合わせること。",
+    "meaningVi": "Việc hỏi để xác minh thông tin.",
+    "exampleJa": "担当部署に手続きの進み具合を照会しました。",
+    "exampleVi": "Tôi đã hỏi bộ phận phụ trách về tiến độ xử lý thủ tục."
+  },
+  {
+    "id": "hr-0011",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "候補日",
+    "reading": "こうほび",
+    "distractors": [
+      "こうぼび",
+      "こうほにち",
+      "こほび"
+    ],
+    "meaningJa": "予定を決める際の選択肢となる日。",
+    "meaningVi": "Ngày được đề xuất để lựa chọn khi xếp lịch.",
+    "exampleJa": "面談の候補日を三つお知らせください。",
+    "exampleVi": "Vui lòng cho biết ba ngày có thể sắp xếp buổi trao đổi."
+  },
+  {
+    "id": "hr-0012",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "近日中",
+    "reading": "きんじつちゅう",
+    "distractors": [
+      "きんにちちゅう",
+      "きんじつじゅ",
+      "ぎんじつちゅう"
+    ],
+    "meaningJa": "今からあまり日がたたないうち。",
+    "meaningVi": "Trong vài ngày tới.",
+    "exampleJa": "近日中に結果をお知らせします。",
+    "exampleVi": "Chúng tôi sẽ thông báo kết quả trong vài ngày tới."
+  },
+  {
+    "id": "hr-0013",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "ご査収",
+    "reading": "ごさしゅう",
+    "distractors": [
+      "ごさしゅ",
+      "ごさじゅう",
+      "ごしゃしゅう"
+    ],
+    "meaningJa": "内容をよく確認して受け取ることを相手に依頼するときの表現。",
+    "meaningVi": "Cách nói trang trọng khi đề nghị người nhận kiểm tra và tiếp nhận tài liệu.",
+    "exampleJa": "添付の見積書をご査収ください。",
+    "exampleVi": "Kính mong quý vị kiểm tra và tiếp nhận báo giá đính kèm."
+  },
+  {
+    "id": "hr-0014",
+    "courseId": "hr",
+    "category": "メール・文書",
+    "word": "ご教示",
+    "reading": "ごきょうじ",
+    "distractors": [
+      "ごきょうし",
+      "ごきょじ",
+      "ごこうじ"
+    ],
+    "meaningJa": "知識や方法を教えてもらうときに使う丁寧な言い方。",
+    "meaningVi": "Cách nói lịch sự khi xin được chỉ dẫn.",
+    "exampleJa": "申請方法をご教示いただけますか。",
+    "exampleVi": "Anh/chị có thể hướng dẫn tôi cách nộp đơn được không?"
+  },
+  {
+    "id": "hr-0015",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "取締役",
+    "reading": "とりしまりやく",
+    "distractors": [
+      "とりしまいやく",
+      "とりしめやく",
+      "とりしまりえき"
+    ],
+    "meaningJa": "株式会社で経営に携わる役員。",
+    "meaningVi": "Thành viên hội đồng quản trị của công ty cổ phần.",
+    "exampleJa": "来月、新しい取締役が就任します。",
+    "exampleVi": "Tháng tới, một thành viên hội đồng quản trị mới sẽ nhậm chức."
+  },
+  {
+    "id": "hr-0016",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "経営陣",
+    "reading": "けいえいじん",
+    "distractors": [
+      "けいえじん",
+      "けえいじん",
+      "けいえいしん"
+    ],
+    "meaningJa": "会社の経営を担う人たち。",
+    "meaningVi": "Ban lãnh đạo điều hành công ty.",
+    "exampleJa": "経営陣が今後の方針を説明しました。",
+    "exampleVi": "Ban lãnh đạo đã giải thích định hướng sắp tới."
+  },
+  {
+    "id": "hr-0017",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "関係部署",
+    "reading": "かんけいぶしょ",
+    "distractors": [
+      "かんけいぶしょう",
+      "かんげいぶしょ",
+      "かんけいふしょ"
+    ],
+    "meaningJa": "その仕事に関わる部門。",
+    "meaningVi": "Các bộ phận liên quan đến công việc đó.",
+    "exampleJa": "変更内容を関係部署に共有します。",
+    "exampleVi": "Tôi sẽ thông báo nội dung thay đổi cho các bộ phận liên quan."
+  },
+  {
+    "id": "hr-0018",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "進捗",
+    "reading": "しんちょく",
+    "distractors": [
+      "しんちょう",
+      "しんしょく",
+      "しんちゅく"
+    ],
+    "meaningJa": "仕事や計画がどこまで進んだかということ。",
+    "meaningVi": "Tiến độ công việc hoặc kế hoạch.",
+    "exampleJa": "会議で採用活動の進捗を報告します。",
+    "exampleVi": "Tôi sẽ báo cáo tiến độ tuyển dụng tại cuộc họp."
+  },
+  {
+    "id": "hr-0019",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "議題",
+    "reading": "ぎだい",
+    "distractors": [
+      "きだい",
+      "ぎたい",
+      "ぎてい"
+    ],
+    "meaningJa": "会議で話し合うテーマ。",
+    "meaningVi": "Chủ đề được đưa ra thảo luận trong cuộc họp.",
+    "exampleJa": "次の議題は研修の日程です。",
+    "exampleVi": "Nội dung thảo luận tiếp theo là lịch đào tạo."
+  },
+  {
+    "id": "hr-0020",
+    "courseId": "hr",
+    "category": "会議・組織",
+    "word": "引継ぎ",
+    "reading": "ひきつぎ",
+    "distractors": [
+      "ひきすぎ",
+      "ひぎつぎ",
+      "ひきづき"
+    ],
+    "meaningJa": "仕事や情報を次の担当者に渡すこと。",
+    "meaningVi": "Việc bàn giao công việc và thông tin cho người phụ trách tiếp theo.",
+    "exampleJa": "異動の前に業務の引継ぎを行います。",
+    "exampleVi": "Tôi sẽ bàn giao công việc trước khi chuyển bộ phận."
+  },
+  {
+    "id": "hr-0021",
+    "courseId": "hr",
+    "category": "採用",
+    "word": "募集要項",
+    "reading": "ぼしゅうようこう",
+    "distractors": [
+      "ぼしゅようこう",
+      "ぼしゅうよこう",
+      "ぼしゅうようごう"
+    ],
+    "meaningJa": "応募条件や応募方法などをまとめた案内。",
+    "meaningVi": "Thông tin tuyển dụng nêu điều kiện và cách ứng tuyển.",
+    "exampleJa": "応募前に募集要項をお読みください。",
+    "exampleVi": "Vui lòng đọc thông tin tuyển dụng trước khi ứng tuyển."
+  },
+  {
+    "id": "hr-0022",
+    "courseId": "hr",
+    "category": "採用",
+    "word": "職務経歴書",
+    "reading": "しょくむけいれきしょ",
+    "distractors": [
+      "しょくむけれきしょ",
+      "しょくむけいりゃくしょ",
+      "しょくぶけいれきしょ"
+    ],
+    "meaningJa": "経験した仕事や実績をまとめた応募書類。",
+    "meaningVi": "Bản mô tả quá trình làm việc và thành tích dùng khi ứng tuyển.",
+    "exampleJa": "履歴書と職務経歴書を送ってください。",
+    "exampleVi": "Vui lòng gửi sơ yếu lý lịch và bản mô tả kinh nghiệm làm việc."
+  },
+  {
+    "id": "hr-0023",
+    "courseId": "hr",
+    "category": "採用",
+    "word": "中途採用",
+    "reading": "ちゅうとさいよう",
+    "distractors": [
+      "ちゅとさいよう",
+      "ちゅうどさいよう",
+      "ちゅうとさいよ"
+    ],
+    "meaningJa": "新卒採用とは別の枠で人材を採用すること。",
+    "meaningVi": "Tuyển dụng theo diện ngoài đợt tuyển sinh viên mới tốt nghiệp.",
+    "exampleJa": "中途採用の面接を担当します。",
+    "exampleVi": "Tôi phụ trách phỏng vấn ứng viên ngoài diện tuyển mới tốt nghiệp."
+  },
+  {
+    "id": "hr-0024",
+    "courseId": "hr",
+    "category": "採用",
+    "word": "合同説明会",
+    "reading": "ごうどうせつめいかい",
+    "distractors": [
+      "ごうとせつめいかい",
+      "ごうどうせつめかい",
+      "ごどうせつめいかい"
+    ],
+    "meaningJa": "複数の会社などが一緒に開く説明会。",
+    "meaningVi": "Buổi giới thiệu do nhiều công ty hoặc tổ chức cùng tổ chức.",
+    "exampleJa": "合同説明会で当社の仕事を紹介します。",
+    "exampleVi": "Chúng tôi sẽ giới thiệu công việc tại công ty trong buổi giới thiệu chung."
+  },
+  {
+    "id": "hr-0025",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "所定労働時間",
+    "reading": "しょていろうどうじかん",
+    "distractors": [
+      "しょてろうどうじかん",
+      "しょていろどうじかん",
+      "しょていろうとうじかん"
+    ],
+    "meaningJa": "会社と働く人との間で定められた労働時間。",
+    "meaningVi": "Thời giờ làm việc được ấn định giữa công ty và người lao động.",
+    "exampleJa": "契約書で所定労働時間を確認しました。",
+    "exampleVi": "Tôi đã kiểm tra thời giờ làm việc được ấn định trong hợp đồng."
+  },
+  {
+    "id": "hr-0026",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "振替休日",
+    "reading": "ふりかえきゅうじつ",
+    "distractors": [
+      "ふりがえきゅうじつ",
+      "ふりかえきゅじつ",
+      "ふりかえきょうじつ"
+    ],
+    "meaningJa": "あらかじめ休日と勤務日を入れ替えて設けた休日。",
+    "meaningVi": "Ngày nghỉ được bố trí bằng cách hoán đổi trước ngày nghỉ với ngày làm việc.",
+    "exampleJa": "日曜の出勤に伴い、あらかじめ月曜を振替休日としました。",
+    "exampleVi": "Vì phải làm việc vào Chủ nhật, công ty đã ấn định trước thứ Hai là ngày nghỉ hoán đổi."
+  },
+  {
+    "id": "hr-0027",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "慶弔休暇",
+    "reading": "けいちょうきゅうか",
+    "distractors": [
+      "けいちょきゅうか",
+      "けいちょうきゅか",
+      "けいじょうきゅうか"
+    ],
+    "meaningJa": "結婚や近親者の不幸などに際して取る休暇。",
+    "meaningVi": "Chế độ nghỉ dành cho việc hiếu hỉ như kết hôn hoặc có tang trong gia đình.",
+    "exampleJa": "結婚に伴う慶弔休暇を申請しました。",
+    "exampleVi": "Tôi đã xin nghỉ theo chế độ hiếu hỉ để kết hôn."
+  },
+  {
+    "id": "hr-0028",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "就業規則",
+    "reading": "しゅうぎょうきそく",
+    "distractors": [
+      "しゅぎょうきそく",
+      "しゅうぎょきそく",
+      "しゅうぎょうぎそく"
+    ],
+    "meaningJa": "労働条件や職場で守る決まりをまとめたもの。",
+    "meaningVi": "Nội quy quy định điều kiện làm việc và các quy tắc tại nơi làm việc.",
+    "exampleJa": "入社時に就業規則の説明を受けました。",
+    "exampleVi": "Khi vào công ty, tôi được giải thích về nội quy lao động."
+  },
+  {
+    "id": "hr-0029",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "標準報酬月額",
+    "reading": "ひょうじゅんほうしゅうげつがく",
+    "distractors": [
+      "ひょうじゅんほしゅうげつがく",
+      "ひょうじゅんほうしゅげつがく",
+      "ひょうじゅんほうしゅうげつかく"
+    ],
+    "meaningJa": "社会保険料などの計算に使う、月々の報酬を区分に当てはめた基準額。",
+    "meaningVi": "Mức thù lao tháng tiêu chuẩn, xác định theo bậc thu nhập để tính các khoản như phí bảo hiểm xã hội.",
+    "exampleJa": "人事担当者が標準報酬月額の仕組みを説明しました。",
+    "exampleVi": "Nhân viên nhân sự đã giải thích cách xác định mức thù lao tháng tiêu chuẩn."
+  },
+  {
+    "id": "hr-0030",
+    "courseId": "hr",
+    "category": "勤怠・労務",
+    "word": "届出書",
+    "reading": "とどけでしょ",
+    "distractors": [
+      "とどけてしょ",
+      "とどけでじょ",
+      "とどきでしょ"
+    ],
+    "meaningJa": "必要な事項を役所や会社などに届け出るための書類。",
+    "meaningVi": "Giấy dùng để khai báo thông tin với cơ quan hành chính hoặc công ty.",
+    "exampleJa": "住所変更の届出書を人事部に提出しました。",
+    "exampleVi": "Tôi đã nộp giấy khai báo thay đổi địa chỉ cho phòng nhân sự."
+  }
+]

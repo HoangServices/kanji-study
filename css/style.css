@@ -1,0 +1,71 @@
+:root {
+  font-family: "Yu Gothic UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  color: #192f48; background: #f7f8f9; line-height: 1.6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #fff; border-bottom: 1px solid #dae0e4; }
+.bar, main { width: min(100% - 40px, 960px); margin-inline: auto; }
+.bar, nav, .brand, .meta, .row-inner, .section-title, .planned { display: flex; align-items: center; }
+.bar, .row-inner, .section-title, .planned, .meta { justify-content: space-between; gap: 12px; }
+.bar { min-height: 80px; }
+.brand { gap: 11px; font-weight: 750; font-size: 20px; color: inherit; text-decoration: none; }
+.brand small, .vi { display: block; font-size: .84rem; font-weight: 400; color: #526575; }
+.brand small { font-size: 11px; letter-spacing: .04em; }
+.seal { display: grid; place-items: center; background: #213b55; color: white; border-radius: 8px; width: 42px; height: 42px; font: 27px Georgia,serif; }
+nav a, button { min-height: 44px; }
+nav a { display: grid; place-items: center; padding: 8px 14px; color: inherit; text-decoration: none; }
+nav a[aria-current] { box-shadow: inset 0 -2px #284a69; font-weight: 700; }
+main { margin-block: 40px; padding-bottom: env(safe-area-inset-bottom); }
+main:focus { outline: none; }
+.hero { background: #1c354e; color: #fff; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 20px; padding: clamp(26px,5vw,60px); border-radius: 16px; }
+.course-label { color: #e6d6b7; font-weight: 650; font-size: .88rem; }
+h1,h2,h3,p { margin-top: 0; }
+h1 { font-size: clamp(30px,4.2vw,50px); line-height: 1.3; margin-bottom: 3px; letter-spacing: -.035em; }
+.heading { margin: 14px 0 22px; }
+.hero .heading .vi { color: #c8d6de; font-size: 1rem; }
+.intro { color: #e0e7ed; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.primary { background: #233f59; color: white; border: 0; padding: 13px 21px; font-weight: 700; border-radius: 7px; }
+.hero .primary { background: #f3e2bd; color: #20384d; margin-top: 9px; }
+.sample { display: grid; place-items: center; padding: 14px; }
+.paper { position: relative; color: #20374e; background: #fffcf5; width: min(100%,225px); border-radius: 7px; padding: 22px; text-align: center; box-shadow: 7px 8px 0 #a8b6ba, 13px 15px 0 #657e8a; transform: rotate(2deg); }
+.sample-word { display: block; font: bold clamp(40px,5vw,61px)/1.5 "Yu Mincho",serif; letter-spacing: .1em; }
+.paper .vi { border-top: 1px solid #d9d7cd; margin-top: 14px; padding-top: 10px; }
+.category { color: #536a79; font-weight: 650; font-size: .85rem; }
+.home-courses { margin-top: 32px; }
+h2 { font-size: 1.3rem; }
+.section-title h2 { margin: 0; }
+.link { background: none; border: 0; font-size: .9rem; }
+.row, .planned { border-radius: 8px; border: 1px solid #d2dce1; background: white; margin-top: 10px; padding: 15px 18px; width: 100%; text-align: left; font-weight: 650; }
+.arrow { font-size: 1.3rem; }
+.panel { max-width: 720px; margin-inline: auto; padding: clamp(20px,4vw,40px); background: white; border: 1px solid #dae0e4; border-radius: 14px; }
+.planned { background: #f7f9fa; color: #536575; }
+.panel h1 { font-size: 2rem; }
+.meta { font-weight: 650; }
+progress { width: 100%; height: 8px; accent-color: #37657c; display: block; margin-top: 10px; }
+.prompt,.question { text-align: center; }
+.prompt { margin: 24px 0 8px; }
+.panel .question { font: bold clamp(31px,6vw,54px)/1.4 "Yu Mincho",serif; margin: 10px 0 24px; }
+.choices { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+.choice { background: white; border: 1px solid #9aafbd; border-radius: 7px; min-height: 58px; padding: 9px; font-weight: 650; font-size: 1.1rem; overflow-wrap: anywhere; }
+.choice:disabled { color: #465769; cursor: default; opacity: 1; }
+.choice.good { color: #195d44; border-color: #408367; background: #ecf6ee; }
+.choice.bad { color: #8b3229; border-color: #b26d62; background: #faf0ee; }
+.feedback { margin: 20px 0; border-left: 3px solid #78949e; padding: 4px 15px; }
+.feedback h2,.feedback h3,.feedback p { margin-bottom: 4px; }
+.feedback h3 { margin-top: 12px; font-size: .9rem; }
+.score { font-size: 1.8rem; font-weight: 700; }
+button:focus-visible,a:focus-visible { outline: 3px solid #bc822a; outline-offset: 3px; }
+button:enabled:hover { filter: brightness(.96); }
+@media (max-width: 620px) {
+  .bar,main { width: calc(100% - 32px); }
+  .bar { min-height: 68px; }
+  nav a { padding-inline: 8px; }
+  main { margin-block: 20px; }
+  .hero { grid-template-columns: 1fr; }
+  .sample { display: none; }
+  .choices { grid-template-columns: 1fr; }
+}
+@media (max-width: 360px) { .brand { gap: 5px; font-size: 16px; } }
+body { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }

@@ -1,0 +1,39 @@
+[
+  {
+    "id": "hr",
+    "nameJa": "総務・人事",
+    "nameVi": "Hành chính – Nhân sự",
+    "status": "available",
+    "wordsFile": "data/words/hr.json"
+  },
+  {
+    "id": "manufacturing",
+    "nameJa": "製造業",
+    "nameVi": "Sản xuất",
+    "status": "planned"
+  },
+  {
+    "id": "care",
+    "nameJa": "介護",
+    "nameVi": "Chăm sóc",
+    "status": "planned"
+  },
+  {
+    "id": "automotive",
+    "nameJa": "自動車整備",
+    "nameVi": "Bảo dưỡng ô tô",
+    "status": "planned"
+  },
+  {
+    "id": "business",
+    "nameJa": "ビジネス共通",
+    "nameVi": "Tiếng Nhật kinh doanh",
+    "status": "planned"
+  },
+  {
+    "id": "life",
+    "nameJa": "日本生活・行政手続き",
+    "nameVi": "Cuộc sống và thủ tục hành chính",
+    "status": "planned"
+  }
+]
